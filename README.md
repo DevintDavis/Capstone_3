@@ -1,6 +1,7 @@
 Capstone 3: South Region Sales
 This Power BI report analyzes EmporiUm in-store and online sales in Florida, South Carolina, and Texas from 2022 through 2025.
-Files
+
+(Files)
 - Davis_capstone3.pbix: two-page Power BI report
 - Capstone3_Sample_Sales.xlsx: supplied sales and product data
 - book list.txt: supplied general-audience book titles and authors
