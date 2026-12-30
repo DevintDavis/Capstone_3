@@ -100,9 +100,9 @@ model, with a revenue difference of $0.00.
 
 ## Video Presentation
 
-[Watch Project Walkthrough](PASTE_VIDEO_LINK_HERE)
+[Watch my 10-minute Capstone 3 Power BI presentation](https://drive.google.com/file/d/1TwsaPrXnVmJO6O6U1T6rSygn_9mcWibq/view?usp=sharing)
 
 ## Author
 
-Devin Davis  
+**Devin Davis**  
 Year Up United | Software Development - Data Analytics
