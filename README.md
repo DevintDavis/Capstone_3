@@ -12,6 +12,10 @@ The objective is to identify sales trends, evaluate product
 performance, and provide actionable insights to support regional
 business decisions.
 
+## Dashboard Preview
+
+<img width="1474" height="770" alt="Screenshot 2026-12-30 192031" src="https://github.com/user-attachments/assets/29181902-e909-4115-83d7-5fd13808f1e2" />
+
 ## Tools Used
 
 - Microsoft Power BI
