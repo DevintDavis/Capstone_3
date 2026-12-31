@@ -97,11 +97,11 @@ model, with a revenue difference of $0.00.
 
 | File | Description |
 |---|---|
-| Davis_capstone3.pbix | Interactive Power BI report |
-| Capstone3_Sample_Sales.xlsx | Original sales dataset |
-| book list.txt | Book titles and author information |
-| Devin_Davis_Capstone_3_Live_Presentation.pptx | Executive presentation highlighting key findings and business recommendations |
-| README.md | Project documentation |
+| [Power BI Dashboard](Davis_capstone3.pbix) | Interactive Power BI report |
+| [Sales Dataset](Capstone3_Sample_Sales.xlsx) | Original sales dataset |
+| [Book List](book%20list.txt) | Book titles and author information |
+| [Executive Presentation](Devin_Davis_Capstone_3_Live_Presentation.pptx) | Key findings and business recommendations |
+| [README](README.md) | Project documentation |
 
 ## Video Presentation
 
