@@ -13,8 +13,13 @@ performance, and provide actionable insights to support regional
 business decisions.
 
 ## Dashboard Preview
-
+### Page 1 - Sales Overview
 <img width="1474" height="770" alt="Screenshot 2026-12-30 192031" src="https://github.com/user-attachments/assets/29181902-e909-4115-83d7-5fd13808f1e2" />
+
+
+### Page 2 - Top 10 Books by Revenue
+
+<img width="1411" height="508" alt="Screenshot 2026-12-31 021139" src="https://github.com/user-attachments/assets/58c0c588-5b77-4fa4-b8ff-ef5a7f0b1f1d" />
 
 ## Tools Used
 
